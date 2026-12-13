@@ -162,3 +162,18 @@
     showcase.style.removeProperty('--tilt-x'); showcase.style.removeProperty('--tilt-y');
   });
 })();
+
+(() => {
+ const root = document.documentElement;
+ const buttons = [...document.querySelectorAll('[data-theme-choice]')];
+ function apply(theme, save = true) {
+  theme = theme === 'dark' ? 'dark' : 'light';
+  root.dataset.theme = theme;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#211A1B' : '#F7F0EA';
+  if (save) { try { localStorage.setItem('portfolio-theme', theme); } catch (_) {} }
+ }
+ buttons.forEach(b => b.addEventListener('click', () => apply(b.dataset.themeChoice)));
+ window.addEventListener('storage', e => { if (e.key === 'portfolio-theme') apply(e.newValue, false); });
+ apply(root.dataset.theme, false);
+})();

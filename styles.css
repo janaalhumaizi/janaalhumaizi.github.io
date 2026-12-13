@@ -15,3 +15,19 @@ body{background:var(--paper)}::selection{background:var(--ink);color:var(--cream
 .hero-quote{margin:0 0 28px;padding-inline-start:20px;border-inline-start:2px solid #B58F82}.hero-quote blockquote{margin:0 0 12px;font-size:1.3rem;line-height:1.9;font-weight:400}.hero-quote blockquote span[lang=ar]{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;line-height:2.1}.hero-quote figcaption{font-size:.8125rem;color:var(--gray);line-height:1.6}.hero-quote figcaption a{text-decoration:none}.hero-quote figcaption a:hover{text-decoration:underline}.translation-note{display:block;margin-top:4px;font-size:.75rem}@media(max-width:640px){.hero-quote{padding-inline-start:14px}.hero-quote blockquote{font-size:1.125rem}}
 
 .art-card.university-card{width:min(84%,330px);height:210px;border-radius:28px}.art-card.university-card img{width:88%;height:auto;max-height:150px;object-fit:contain}@media(max-width:640px){.art-card.university-card{height:185px;border-radius:24px}}
+
+/* Explicit, persistent light and dark appearance choices. */
+:root{color-scheme:light}.display-controls{display:flex;align-items:center;gap:10px}.theme-picker{display:flex;border:1px solid var(--line);border-radius:30px;padding:3px;gap:2px}.theme-picker button{border:0;font-size:.875rem;padding:7px 12px;min-height:40px;white-space:nowrap}.theme-picker button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+html[data-theme=dark]{color-scheme:dark;--ink:#F3E8DF;--gray:#C7BAB6;--paper:#211A1B;--cream:#292122;--rose:#493336;--rose-soft:#34282A;--line:rgba(232,209,197,.25);--shadow:0 18px 55px -32px #000}
+html[data-theme=dark] body{background:var(--paper)}
+html[data-theme=dark] .site-header{background:#211A1BF2}
+html[data-theme=dark] .showcase-art{background:linear-gradient(145deg,#3D2C2F,#53383D);border-color:var(--line)}
+html[data-theme=dark] .art-card{background:linear-gradient(135deg,#F7F0EA,#E8D1C5);border-color:#E8D1C5}
+html[data-theme=dark] .art-orbits i{border-color:#E8D1C538}
+html[data-theme=dark] .featured .project-logo{background:#F3E8DF;border-color:#E8D1C5}
+html[data-theme=dark] .tags span{border-color:var(--line);background:#FFFFFF05}
+html[data-theme=dark] .project-card:hover{border-color:#E8D1C580}
+html[data-theme=dark] .contact{background:#171213;color:var(--ink)}
+html[data-theme=dark] .contact a:focus-visible{outline-color:var(--ink)}
+html[data-theme=dark] .logo-item>div{background:#F7F0EA}
+@media(max-width:1100px){.site-header{flex-wrap:wrap;gap:12px}.site-header nav{gap:16px}.display-controls{margin-inline-start:auto}}@media(max-width:640px){.display-controls{justify-content:space-between;width:100%;margin:0}.theme-picker{flex-shrink:0}}
