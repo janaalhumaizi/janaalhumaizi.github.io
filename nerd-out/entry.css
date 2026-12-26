@@ -1,0 +1,14 @@
+.entering>header,.entering>#app,#zoomFace[hidden]{display:none}
+#welcome{min-height:100svh;background:radial-gradient(ellipse at 60% 35%,#fff4eb,transparent 60%),#f5f2ff;display:flex;flex-direction:column;color:#211937}
+#welcome nav{width:100%;padding-block:25px}
+#welcome article{margin:auto;width:min(94%,1060px);padding:36px 0 90px;display:grid;grid-template-columns:4fr 6fr;gap:4%;align-items:center}
+#welcome h1{font-size:clamp(46px,5.5vw,78px);line-height:.98;letter-spacing:-.065em;margin:16px 0 22px}
+#welcome em{color:#7048cc;font-style:normal}
+#welcome p{max-width:32ch;color:#655e77;font-size:18px}
+#welcome strong{font-size:12px;letter-spacing:.18em;color:#6d4ac4}
+#guest{margin:26px 0 10px;background:#5936bd;color:white;padding:16px 26px;border-radius:30px;font-size:16px;transition:transform .2s}
+#guest:hover{transform:translateY(-3px)}
+#campus{border:7px solid white;border-radius:32px;overflow:hidden;box-shadow:0 26px 66px #45257428;background:#282033}
+#campus canvas{display:block;width:100%;height:clamp(315px,36vw,430px);object-fit:cover}
+#zoomFace{position:absolute;top:8px;left:8px;z-index:2;padding:6px 10px;font-size:12px}
+@media(max-width:760px){#welcome article{display:flex;flex-direction:column-reverse;width:min(90%,490px);padding:12px 0 40px;gap:26px;text-align:center}#campus{width:100%}#campus canvas{height:clamp(170px,28svh,280px)}#welcome h1{margin:10px 0 16px}#guest,#welcome p{margin-inline:auto}}
